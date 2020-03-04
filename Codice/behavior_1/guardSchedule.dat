@@ -1,0 +1,21 @@
+Inserire nella linea successiva all'asterisco gli orari di inizio e fine guardia secondo la seguente sintassi:
+
+
+
+(inizioGuardia, fineGuardia)
+
+
+
+Esempio:
+
+
+
+(23.30, 7.30)
+
+
+
+*
+
+
+
+(23.30, 7.30)

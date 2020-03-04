@@ -1,0 +1,18 @@
+Inserire nella linea successiva all'asterisco i colori e i corrispondenti vani della casa secondo la seguente sintassi:
+
+
+{(r1, g1, b1): "nomeVano1", (r2, g2, b2): "nomeVano2", ... , (rN, gN, bN): "nomeVanoN"}
+
+Nota: non usare i colori (255, 0, 255) riservato per la stazione di ricarica,
+(0, 255, 255) riservato per porta principale, (255, 255, 255) riservato per gli ostacoli.
+
+
+Esempio:
+
+{(13, 35, 62): "salotto", (255, 0, 0): "cucina", (0, 255, 0): "bagno", (0, 0, 255): "cameraDaLetto"}
+
+
+*
+
+
+{(13, 35, 62): "salotto", (255, 0, 0): "cucina", (0, 255, 0): "bagno", (0, 0, 255): "cameraDaLetto"}

@@ -1,0 +1,11 @@
+Inserire nella linea successiva all'asterisco le coordinate cui il robot viene accesso secondo la seguente sintassi:
+
+(x, y)
+
+Esempio:
+
+(0, 0)
+
+*
+
+(0, 0)

@@ -1,0 +1,13 @@
+Inserire nella linea successiva all'asterisco i promemoria, la data e l'ora a cui deve essere ricordato secondo la seguente sintassi:
+
+{"nomePromemoria1": (oraPromemoria1, (giornoPromemoria1, mesePromemoria1, annoPromemoria1)), "nomePromemoria2": (oraPromemoria2, (giornoPromemoria2, mesePromemoria2, annoPromemoria2)), ... , "nomePromemoriaN": (oraPromemoriaN, (giornoPromemoriaN, mesePromemoriaN, annoPromemoriaN))}
+
+Se il promemoria deve essere ricordato tutti i giorni, inserire al posto di (giornoPromemoria, mesePromemoria, annoPromemoria) il numero 0.
+
+Esempio:
+
+{"pastiglia": (0, 11.30), "dentista": ((27, 7, 2018), 18.30)}
+
+*
+
+{"pastiglia": (0, 11.30), "dentista": ((27, 7, 2018), 18.30)}
